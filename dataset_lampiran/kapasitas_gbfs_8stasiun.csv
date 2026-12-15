@@ -1,0 +1,9 @@
+﻿id_stasiun,nama_singkat,nama_stasiun_gbfs,latitude,longitude,kapasitas_gbfs_aktual,kapasitas_usulan_ekspansi,status_botol_leher,live_sepeda_0411_est,live_ebike_0411_est,live_dok_kosong_0411_est
+0,Hoboken Term,Hudson Pl & Hoboken Terminal,40.716247,-74.033459,42,42,Tidak,0,0,39
+1,Grove St,Grove St PATH,40.719586,-74.043117,42,54,Ya (+12 dok),1,1,39
+2,River & 1st,River St & 1 St,40.737215,-74.028865,24,36,Ya (+12 dok),0,0,24
+3,Exchange Pl,Exchange Pl,40.735938,-74.030305,30,30,Tidak,1,0,27
+4,Newport,Newport PATH,40.727224,-74.033759,18,18,Tidak,0,0,17
+5,Hamilton Pk,Hamilton Park,40.727596,-74.044247,26,38,Ya (+12 dok),22,16,3
+6,Columbus Pk,Columbus Park - Clinton St & 9 St,40.748161,-74.032453,26,26,Tidak,24,15,0
+7,City Hall,City Hall - Washington St & 1 St,40.73736,-74.03097,8,20,Ya (+12 dok),0,0,4

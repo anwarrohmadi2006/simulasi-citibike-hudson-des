@@ -1,0 +1,5 @@
+﻿skenario,jumlah_replikasi,rata_rata_kegagalan_persen,ci95_bawah_persen,ci95_atas_persen,selisih_vs_existing_pp,penurunan_relatif_persen,rata_rata_sepeda_dipindah_per_hari,rata_rata_jarak_truk_km_per_hari,galat_konservasi_massa
+"Existing (0 Truk, 216 Dok)",500,16.3414,10.9638,20.701,0.0,0.0,0.0,0.0,0
+"Usulan 1 (1 Truk Reaktif, 216 Dok)",500,10.7054,4.9026,16.3224,-5.636,-34.49,0.0,92.95,0
+"Usulan 2 (1 Truk Hibrid + Bike Angels 20%, 216 Dok)",500,8.704,3.8518,13.8047,-7.6375,-46.74,0.0,114.99,0
+Usulan 3 (Ekspansi +48 Dok -> 264 Dok + 1 Truk Hibrid),500,6.927,1.9395,12.2968,-9.4144,-57.61,0.0,120.15,0

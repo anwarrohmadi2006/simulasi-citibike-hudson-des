@@ -1,0 +1,2042 @@
+{
+  "execution_time_sec": 92.54647707939148,
+  "data_quality": {
+    "rows_202609": 106628,
+    "rows_202409": 115558,
+    "null_start_station_2026": 0,
+    "null_end_station_2026": 284,
+    "nonpositive_dur_2026": 0,
+    "outlier_gt90m_2026": 402,
+    "ebike_share_2026_pct": 59.65600030010879,
+    "member_share_2026_pct": 73.8942866789211,
+    "cluster_out_2026": 21543,
+    "cluster_intra_2026": 2925
+  },
+  "gbfs_reconciliation": [
+    {
+      "id": 0,
+      "short": "Hoboken Term",
+      "name": "Hudson Pl & Hoboken Terminal",
+      "v1_capacity": 50,
+      "gbfs_capacity": 42,
+      "live_bikes": 0,
+      "live_ebikes": 0,
+      "live_docks_avail": 39,
+      "live_disabled_bikes": 1
+    },
+    {
+      "id": 1,
+      "short": "Grove St",
+      "name": "Grove St PATH",
+      "v1_capacity": 40,
+      "gbfs_capacity": 42,
+      "live_bikes": 1,
+      "live_ebikes": 1,
+      "live_docks_avail": 39,
+      "live_disabled_bikes": 2
+    },
+    {
+      "id": 2,
+      "short": "River & 1st",
+      "name": "River St & 1 St",
+      "v1_capacity": 35,
+      "gbfs_capacity": 24,
+      "live_bikes": 0,
+      "live_ebikes": 0,
+      "live_docks_avail": 24,
+      "live_disabled_bikes": 0
+    },
+    {
+      "id": 3,
+      "short": "Exchange Pl",
+      "name": "Exchange Pl",
+      "v1_capacity": 35,
+      "gbfs_capacity": 30,
+      "live_bikes": 1,
+      "live_ebikes": 0,
+      "live_docks_avail": 27,
+      "live_disabled_bikes": 2
+    },
+    {
+      "id": 4,
+      "short": "Newport",
+      "name": "Newport PATH",
+      "v1_capacity": 35,
+      "gbfs_capacity": 18,
+      "live_bikes": 0,
+      "live_ebikes": 0,
+      "live_docks_avail": 17,
+      "live_disabled_bikes": 1
+    },
+    {
+      "id": 5,
+      "short": "Hamilton Pk",
+      "name": "Hamilton Park",
+      "v1_capacity": 30,
+      "gbfs_capacity": 26,
+      "live_bikes": 22,
+      "live_ebikes": 16,
+      "live_docks_avail": 3,
+      "live_disabled_bikes": 1
+    },
+    {
+      "id": 6,
+      "short": "Columbus Pk",
+      "name": "Columbus Park - Clinton St & 9 St",
+      "v1_capacity": 30,
+      "gbfs_capacity": 26,
+      "live_bikes": 24,
+      "live_ebikes": 15,
+      "live_docks_avail": 0,
+      "live_disabled_bikes": 2
+    },
+    {
+      "id": 7,
+      "short": "City Hall",
+      "name": "City Hall - Washington St & 1 St",
+      "v1_capacity": 30,
+      "gbfs_capacity": 8,
+      "live_bikes": 0,
+      "live_ebikes": 0,
+      "live_docks_avail": 4,
+      "live_disabled_bikes": 4
+    }
+  ],
+  "dist_matrix_km": [
+    [
+      0.0,
+      2.975,
+      0.222,
+      2.993,
+      1.425,
+      2.185,
+      1.914,
+      0.378
+    ],
+    [
+      2.975,
+      0.0,
+      3.125,
+      1.095,
+      1.581,
+      1.236,
+      4.482,
+      3.027
+    ],
+    [
+      0.222,
+      3.125,
+      0.0,
+      3.191,
+      1.601,
+      2.268,
+      1.692,
+      0.24
+    ],
+    [
+      2.993,
+      1.095,
+      3.191,
+      0.0,
+      1.63,
+      2.028,
+      4.777,
+      3.174
+    ],
+    [
+      1.425,
+      1.581,
+      1.601,
+      1.63,
+      0.0,
+      1.195,
+      3.147,
+      1.555
+    ],
+    [
+      2.185,
+      1.236,
+      2.268,
+      2.028,
+      1.195,
+      0.0,
+      3.366,
+      2.104
+    ],
+    [
+      1.914,
+      4.482,
+      1.692,
+      4.777,
+      3.147,
+      3.366,
+      0.0,
+      1.63
+    ],
+    [
+      0.378,
+      3.027,
+      0.24,
+      3.174,
+      1.555,
+      2.104,
+      1.63,
+      0.0
+    ]
+  ],
+  "v1_single_station_audit": {
+    "2024_09_19_base": {
+      "station": "Grove St PATH",
+      "date": "2024-09-19",
+      "capacity": 30,
+      "out_count": 214,
+      "in_count": 241,
+      "success_rents": 139,
+      "failed_rents": 75,
+      "success_returns": 124,
+      "failed_returns": 117,
+      "total_req": 455,
+      "total_fail": 192,
+      "fail_rate": 42.1978021978022,
+      "rebalance_ops": 0
+    },
+    "2024_09_19_rebal_teleport": {
+      "station": "Grove St PATH",
+      "date": "2024-09-19",
+      "capacity": 30,
+      "out_count": 214,
+      "in_count": 241,
+      "success_rents": 214,
+      "failed_rents": 0,
+      "success_returns": 241,
+      "failed_returns": 0,
+      "total_req": 455,
+      "total_fail": 0,
+      "fail_rate": 0.0,
+      "rebalance_ops": 23
+    },
+    "2026_09_16_base_c42": {
+      "station": "Grove St PATH",
+      "date": "2026-09-16",
+      "capacity": 42,
+      "out_count": 196,
+      "in_count": 206,
+      "success_rents": 136,
+      "failed_rents": 60,
+      "success_returns": 115,
+      "failed_returns": 91,
+      "total_req": 402,
+      "total_fail": 151,
+      "fail_rate": 37.56218905472637,
+      "rebalance_ops": 0
+    },
+    "2026_09_16_rebal_teleport": {
+      "station": "Grove St PATH",
+      "date": "2026-09-16",
+      "capacity": 42,
+      "out_count": 196,
+      "in_count": 206,
+      "success_rents": 196,
+      "failed_rents": 0,
+      "success_returns": 206,
+      "failed_returns": 0,
+      "total_req": 402,
+      "total_fail": 0,
+      "fail_rate": 0.0,
+      "rebalance_ops": 18
+    }
+  },
+  "v1_multistation_audit_2026_09_16": {
+    "n_intra_trips_sep16": 106,
+    "v1_base": {
+      "policy": "v1_baseline",
+      "total_req": 1707,
+      "total_fail": 318,
+      "fail_rate": 18.629173989455182,
+      "ghost_returns": 7,
+      "bikes_rebalanced_nonconserved": 0
+    },
+    "v1_sched": {
+      "policy": "v1_scheduled",
+      "total_req": 1707,
+      "total_fail": 283,
+      "fail_rate": 16.578793204452253,
+      "ghost_returns": 6,
+      "bikes_rebalanced_nonconserved": 156
+    },
+    "v1_react_teleport": {
+      "policy": "v1_reactive",
+      "total_req": 1707,
+      "total_fail": 0,
+      "fail_rate": 0.0,
+      "ghost_returns": 0,
+      "bikes_rebalanced_nonconserved": 416
+    },
+    "v1_gbfs_base": {
+      "policy": "v1_baseline",
+      "total_req": 1707,
+      "total_fail": 353,
+      "fail_rate": 20.679554774458115,
+      "ghost_returns": 9,
+      "bikes_rebalanced_nonconserved": 0
+    }
+  },
+  "waterfall_sep16": [
+    {
+      "stage": "1. V1 Baseline (Assumed C=285, Decoupled, 50%)",
+      "fail_rate": 18.629173989455182,
+      "total_fail": 318,
+      "ghost": 7
+    },
+    {
+      "stage": "2. V1 + Real GBFS Cap (C=216, Decoupled, 50%)",
+      "fail_rate": 20.679554774458115,
+      "total_fail": 353,
+      "ghost": 9
+    },
+    {
+      "stage": "3. V2 Coupled Conservation (C=216, 50% Init)",
+      "fail_rate": 20.671378091872793,
+      "total_fail": 351,
+      "ghost": 0
+    },
+    {
+      "stage": "4. V2 Coupled + Overnight Init (C=216)",
+      "fail_rate": 16.705882352941178,
+      "total_fail": 284,
+      "ghost": 0
+    },
+    {
+      "stage": "5. V1 Reactive Teleport (C=285, Non-Physical)",
+      "fail_rate": 0.0,
+      "total_fail": 0,
+      "ghost": 0
+    },
+    {
+      "stage": "6. V2 Reactive 1-Truck (Physical Speed/Q=20)",
+      "fail_rate": 14.302530900529723,
+      "total_fail": 243,
+      "ghost": 0
+    },
+    {
+      "stage": "7. V2 Hybrid 1-Truck + Proactive",
+      "fail_rate": 13.815402704291593,
+      "total_fail": 235,
+      "ghost": 0
+    },
+    {
+      "stage": "8. V2 Hybrid 1-Truck + Bike Angels 20%",
+      "fail_rate": 11.750881316098708,
+      "total_fail": 200,
+      "ghost": 0
+    }
+  ],
+  "v2_sep16_details": {
+    "base_overnight": {
+      "total_req": 1700,
+      "total_fail": 284,
+      "failed_rents": 127,
+      "failed_returns": 157,
+      "fail_rate": 16.705882352941178,
+      "rent_fail_rate": 15.011820330969266,
+      "return_fail_rate": 18.384074941451992,
+      "cancelled_intra_returns": 7,
+      "bikes_rebalanced": 0,
+      "truck_km": 0,
+      "truck_dispatches": 0,
+      "angels_diverted": 0,
+      "conservation_error": 0,
+      "stock_bound_violations": 0,
+      "truck_bound_violations": 0,
+      "accounting_ok": true,
+      "final_stocks": {
+        "0": 6,
+        "1": 0,
+        "2": 0,
+        "3": 2,
+        "4": 1,
+        "5": 19,
+        "6": 18,
+        "7": 2
+      },
+      "stats": {
+        "0": {
+          "success_rents": 121,
+          "failed_rents": 0,
+          "success_returns": 122,
+          "failed_returns": 0,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 0,
+          "bikes_injected": 0,
+          "bikes_extracted": 0
+        },
+        "1": {
+          "success_rents": 136,
+          "failed_rents": 60,
+          "success_returns": 131,
+          "failed_returns": 75,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 0,
+          "bikes_injected": 0,
+          "bikes_extracted": 0
+        },
+        "2": {
+          "success_rents": 86,
+          "failed_rents": 67,
+          "success_returns": 81,
+          "failed_returns": 76,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 0,
+          "bikes_injected": 0,
+          "bikes_extracted": 0
+        },
+        "3": {
+          "success_rents": 69,
+          "failed_rents": 0,
+          "success_returns": 67,
+          "failed_returns": 2,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 0,
+          "bikes_injected": 0,
+          "bikes_extracted": 0
+        },
+        "4": {
+          "success_rents": 68,
+          "failed_rents": 0,
+          "success_returns": 66,
+          "failed_returns": 2,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 0,
+          "bikes_injected": 0,
+          "bikes_extracted": 0
+        },
+        "5": {
+          "success_rents": 85,
+          "failed_rents": 0,
+          "success_returns": 82,
+          "failed_returns": 0,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 0,
+          "bikes_injected": 0,
+          "bikes_extracted": 0
+        },
+        "6": {
+          "success_rents": 79,
+          "failed_rents": 0,
+          "success_returns": 75,
+          "failed_returns": 0,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 0,
+          "bikes_injected": 0,
+          "bikes_extracted": 0
+        },
+        "7": {
+          "success_rents": 75,
+          "failed_rents": 0,
+          "success_returns": 73,
+          "failed_returns": 2,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 0,
+          "bikes_injected": 0,
+          "bikes_extracted": 0
+        }
+      }
+    },
+    "reactive_1trk": {
+      "total_req": 1699,
+      "total_fail": 243,
+      "failed_rents": 105,
+      "failed_returns": 138,
+      "fail_rate": 14.302530900529723,
+      "rent_fail_rate": 12.411347517730496,
+      "return_fail_rate": 16.178194607268466,
+      "cancelled_intra_returns": 8,
+      "bikes_rebalanced": 178,
+      "truck_km": 75.0529659824672,
+      "truck_dispatches": 51,
+      "angels_diverted": 0,
+      "conservation_error": 0,
+      "stock_bound_violations": 0,
+      "truck_bound_violations": 0,
+      "accounting_ok": true,
+      "final_stocks": {
+        "0": 17,
+        "1": 0,
+        "2": 2,
+        "3": 2,
+        "4": 8,
+        "5": 6,
+        "6": 15,
+        "7": 2
+      },
+      "stats": {
+        "0": {
+          "success_rents": 121,
+          "failed_rents": 0,
+          "success_returns": 118,
+          "failed_returns": 4,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 3,
+          "bikes_injected": 15,
+          "bikes_extracted": 0
+        },
+        "1": {
+          "success_rents": 137,
+          "failed_rents": 59,
+          "success_returns": 136,
+          "failed_returns": 70,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 3,
+          "bikes_injected": 9,
+          "bikes_extracted": 13
+        },
+        "2": {
+          "success_rents": 111,
+          "failed_rents": 42,
+          "success_returns": 104,
+          "failed_returns": 53,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 12,
+          "bikes_injected": 29,
+          "bikes_extracted": 25
+        },
+        "3": {
+          "success_rents": 69,
+          "failed_rents": 0,
+          "success_returns": 67,
+          "failed_returns": 2,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 0,
+          "bikes_injected": 0,
+          "bikes_extracted": 0
+        },
+        "4": {
+          "success_rents": 65,
+          "failed_rents": 3,
+          "success_returns": 63,
+          "failed_returns": 5,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 4,
+          "bikes_injected": 12,
+          "bikes_extracted": 5
+        },
+        "5": {
+          "success_rents": 85,
+          "failed_rents": 0,
+          "success_returns": 77,
+          "failed_returns": 4,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 4,
+          "bikes_injected": 9,
+          "bikes_extracted": 17
+        },
+        "6": {
+          "success_rents": 79,
+          "failed_rents": 0,
+          "success_returns": 75,
+          "failed_returns": 0,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 9,
+          "bikes_injected": 11,
+          "bikes_extracted": 14
+        },
+        "7": {
+          "success_rents": 74,
+          "failed_rents": 1,
+          "success_returns": 75,
+          "failed_returns": 0,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 10,
+          "bikes_injected": 8,
+          "bikes_extracted": 11
+        }
+      }
+    },
+    "hybrid_1trk": {
+      "total_req": 1701,
+      "total_fail": 235,
+      "failed_rents": 104,
+      "failed_returns": 131,
+      "fail_rate": 13.815402704291593,
+      "rent_fail_rate": 12.293144208037825,
+      "return_fail_rate": 15.321637426900587,
+      "cancelled_intra_returns": 6,
+      "bikes_rebalanced": 260,
+      "truck_km": 119.77563705181657,
+      "truck_dispatches": 60,
+      "angels_diverted": 0,
+      "conservation_error": 0,
+      "stock_bound_violations": 0,
+      "truck_bound_violations": 0,
+      "accounting_ok": true,
+      "final_stocks": {
+        "0": 21,
+        "1": 0,
+        "2": 7,
+        "3": 13,
+        "4": 8,
+        "5": 2,
+        "6": 8,
+        "7": 3
+      },
+      "stats": {
+        "0": {
+          "success_rents": 121,
+          "failed_rents": 0,
+          "success_returns": 122,
+          "failed_returns": 0,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 6,
+          "bikes_injected": 34,
+          "bikes_extracted": 19
+        },
+        "1": {
+          "success_rents": 153,
+          "failed_rents": 43,
+          "success_returns": 148,
+          "failed_returns": 58,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 9,
+          "bikes_injected": 19,
+          "bikes_extracted": 19
+        },
+        "2": {
+          "success_rents": 94,
+          "failed_rents": 59,
+          "success_returns": 90,
+          "failed_returns": 67,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 7,
+          "bikes_injected": 17,
+          "bikes_extracted": 11
+        },
+        "3": {
+          "success_rents": 69,
+          "failed_rents": 0,
+          "success_returns": 67,
+          "failed_returns": 2,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 1,
+          "bikes_injected": 11,
+          "bikes_extracted": 0
+        },
+        "4": {
+          "success_rents": 68,
+          "failed_rents": 0,
+          "success_returns": 66,
+          "failed_returns": 2,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 4,
+          "bikes_injected": 10,
+          "bikes_extracted": 3
+        },
+        "5": {
+          "success_rents": 83,
+          "failed_rents": 2,
+          "success_returns": 80,
+          "failed_returns": 2,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 11,
+          "bikes_injected": 20,
+          "bikes_extracted": 37
+        },
+        "6": {
+          "success_rents": 79,
+          "failed_rents": 0,
+          "success_returns": 76,
+          "failed_returns": 0,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 9,
+          "bikes_injected": 17,
+          "bikes_extracted": 28
+        },
+        "7": {
+          "success_rents": 75,
+          "failed_rents": 0,
+          "success_returns": 75,
+          "failed_returns": 0,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 8,
+          "bikes_injected": 7,
+          "bikes_extracted": 8
+        }
+      }
+    },
+    "hybrid_angels20": {
+      "total_req": 1702,
+      "total_fail": 200,
+      "failed_rents": 75,
+      "failed_returns": 125,
+      "fail_rate": 11.750881316098708,
+      "rent_fail_rate": 8.865248226950355,
+      "return_fail_rate": 14.602803738317757,
+      "cancelled_intra_returns": 5,
+      "bikes_rebalanced": 248,
+      "truck_km": 115.5341416530953,
+      "truck_dispatches": 53,
+      "angels_diverted": 38,
+      "conservation_error": 0,
+      "stock_bound_violations": 0,
+      "truck_bound_violations": 0,
+      "accounting_ok": true,
+      "final_stocks": {
+        "0": 12,
+        "1": 0,
+        "2": 3,
+        "3": 3,
+        "4": 8,
+        "5": 4,
+        "6": 8,
+        "7": 2
+      },
+      "stats": {
+        "0": {
+          "success_rents": 133,
+          "failed_rents": 0,
+          "success_returns": 131,
+          "failed_returns": 1,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 1,
+          "rebalance_stops": 4,
+          "bikes_injected": 24,
+          "bikes_extracted": 15
+        },
+        "1": {
+          "success_rents": 146,
+          "failed_rents": 41,
+          "success_returns": 145,
+          "failed_returns": 58,
+          "angels_rent_diverted": 9,
+          "angels_return_diverted": 3,
+          "rebalance_stops": 8,
+          "bikes_injected": 12,
+          "bikes_extracted": 16
+        },
+        "2": {
+          "success_rents": 108,
+          "failed_rents": 33,
+          "success_returns": 90,
+          "failed_returns": 55,
+          "angels_rent_diverted": 12,
+          "angels_return_diverted": 12,
+          "rebalance_stops": 6,
+          "bikes_injected": 25,
+          "bikes_extracted": 9
+        },
+        "3": {
+          "success_rents": 78,
+          "failed_rents": 0,
+          "success_returns": 67,
+          "failed_returns": 5,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 1,
+          "bikes_injected": 10,
+          "bikes_extracted": 0
+        },
+        "4": {
+          "success_rents": 68,
+          "failed_rents": 0,
+          "success_returns": 66,
+          "failed_returns": 1,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 1,
+          "rebalance_stops": 4,
+          "bikes_injected": 15,
+          "bikes_extracted": 8
+        },
+        "5": {
+          "success_rents": 84,
+          "failed_rents": 1,
+          "success_returns": 81,
+          "failed_returns": 2,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 11,
+          "bikes_injected": 22,
+          "bikes_extracted": 37
+        },
+        "6": {
+          "success_rents": 79,
+          "failed_rents": 0,
+          "success_returns": 77,
+          "failed_returns": 0,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 10,
+          "bikes_injected": 17,
+          "bikes_extracted": 29
+        },
+        "7": {
+          "success_rents": 75,
+          "failed_rents": 0,
+          "success_returns": 74,
+          "failed_returns": 3,
+          "angels_rent_diverted": 0,
+          "angels_return_diverted": 0,
+          "rebalance_stops": 5,
+          "bikes_injected": 4,
+          "bikes_extracted": 5
+        }
+      }
+    }
+  },
+  "clcg_verification": {
+    "n_samples": 100000,
+    "mean": 0.5004626778972091,
+    "theoretical_mean": 0.5,
+    "variance": 0.08351241652966475,
+    "theoretical_variance": 0.08333333333333333,
+    "ks_stat": 0.0016953550860635547,
+    "ks_pvalue": 0.9355920135165922,
+    "chi2_stat": 16.6664,
+    "chi2_pvalue": 0.6124570608530397,
+    "lag1_autocorr": -0.004048724850343786,
+    "lag5_autocorr": 0.007339792929578624,
+    "runs_z": 0.2163528765190223,
+    "runs_pvalue": 0.8287126954172543,
+    "passed": true
+  },
+  "input_verification": {
+    "v1_chisquare_bug": {
+      "lambda_raw": 3.75,
+      "v1_chi2_uniform_bug": 32.13333333333333,
+      "v1_pval_uniform_bug": 0.0974021395542748,
+      "counts_v1_raw": [
+        1,
+        1,
+        2,
+        1,
+        4,
+        1,
+        5,
+        4,
+        8,
+        8,
+        3,
+        4,
+        5,
+        5,
+        5,
+        3,
+        6,
+        8,
+        4,
+        3,
+        2,
+        5,
+        1,
+        1
+      ]
+    },
+    "v2_poisson_24h_stationary": {
+      "n_intervals": 6336,
+      "lambda": 2.742424242424242,
+      "variance": 11.400416158427209,
+      "dispersion_index": 4.157057825724839,
+      "dispersion_pvalue": 0.0,
+      "chi2_stat": 21761.916043130208,
+      "chi2_df": 8,
+      "chi2_pvalue": 0.0,
+      "n_merged_bins": 10
+    },
+    "v2_poisson_08h_peak": {
+      "n_intervals": 264,
+      "lambda": 3.393939393939394,
+      "variance": 4.7339555248300496,
+      "dispersion_index": 1.3948261814231395,
+      "dispersion_pvalue": 4.739357893446261e-05,
+      "chi2_stat": 21.43714931964018,
+      "chi2_df": 7,
+      "chi2_pvalue": 0.003174254792796197,
+      "n_merged_bins": 9
+    },
+    "v1_gamma_bug": {
+      "v1_shape": 0.4663470790608928,
+      "v1_loc_discarded": 1.0083999999999997,
+      "v1_scale": 1.5826304593053853,
+      "v1_broken_mean_without_loc": 0.7380550919298655,
+      "empirical_mean_day": 7.764639952718676,
+      "empirical_std_day": 7.255053453064967
+    },
+    "v2_duration_all_weekdays": {
+      "n": 17342,
+      "empirical_mean": 7.926190120324453,
+      "empirical_median": 6.117975,
+      "empirical_std": 7.002256036755736,
+      "gamma_floc0": {
+        "shape": 2.3849288140469636,
+        "scale": 3.3234493514607566
+      },
+      "lognorm_floc0": {
+        "mu": 1.8461107086019692,
+        "sigma": 0.63208039369624
+      },
+      "candidates": {
+        "Lognormal": {
+          "params": [
+            0.63208039369624,
+            0.0,
+            6.335132370123793
+          ],
+          "loglik": -48667.03762915077,
+          "aic": 97338.07525830154,
+          "ks_stat": 0.03759972135140799,
+          "ks_pvalue": 9.73793297662134e-22,
+          "mean_theoretical": 7.735913067177415,
+          "std_theoretical": 5.421308779290217
+        },
+        "Gamma": {
+          "params": [
+            2.3849288140469636,
+            0.0,
+            3.3234493514607566
+          ],
+          "loglik": -50284.55158903434,
+          "aic": 100573.10317806868,
+          "ks_stat": 0.08832539036328313,
+          "ks_pvalue": 3.6281017619437057e-118,
+          "mean_theoretical": 7.926190120324453,
+          "std_theoretical": 5.1324742001248245
+        },
+        "Weibull": {
+          "params": [
+            1.3886025543464966,
+            0.0,
+            8.797127025904114
+          ],
+          "loglik": -51570.02279612336,
+          "aic": 103144.04559224672,
+          "ks_stat": 0.10521686907512318,
+          "ks_pvalue": 1.2672474236915314e-167,
+          "mean_theoretical": 8.028354673450476,
+          "std_theoretical": 5.854919747042824
+        },
+        "Exponential": {
+          "params": [
+            0.0,
+            7.926190120324453
+          ],
+          "loglik": -53242.931172440956,
+          "aic": 106487.86234488191,
+          "ks_stat": 0.2161387367557942,
+          "ks_pvalue": 0.0,
+          "mean_theoretical": 7.926190120324453,
+          "std_theoretical": 7.926190120324453
+        }
+      }
+    },
+    "v2_duration_classic": {
+      "n": 7329,
+      "empirical_mean": 8.509749420111884,
+      "empirical_median": 6.481433333333333,
+      "empirical_std": 7.692209805408416,
+      "gamma_floc0": {
+        "shape": 2.108783187130617,
+        "scale": 4.035383756872107
+      },
+      "lognorm_floc0": {
+        "mu": 1.8857536811228952,
+        "sigma": 0.6861550387952212
+      },
+      "candidates": {
+        "Lognormal": {
+          "params": [
+            0.6861550387952212,
+            0.0,
+            6.5913203241374525
+          ],
+          "loglik": -21459.60912946635,
+          "aic": 42923.2182589327,
+          "ks_stat": 0.033567010470120784,
+          "ks_pvalue": 1.309183896765066e-07,
+          "mean_theoretical": 8.340790947928399,
+          "std_theoretical": 6.4676834258625195
+        },
+        "Gamma": {
+          "params": [
+            2.108783187130617,
+            0.0,
+            4.035383756872107
+          ],
+          "loglik": -22057.222801911055,
+          "aic": 44118.44560382211,
+          "ks_stat": 0.08347617541660357,
+          "ks_pvalue": 7.078957114049972e-45,
+          "mean_theoretical": 8.509749420111884,
+          "std_theoretical": 5.860043053167044
+        },
+        "Weibull": {
+          "params": [
+            1.339092490247626,
+            0.0,
+            9.378488741467843
+          ],
+          "loglik": -22470.820146160662,
+          "aic": 44945.640292321325,
+          "ks_stat": 0.09818307369716894,
+          "ks_pvalue": 5.9650846615982505e-62,
+          "mean_theoretical": 8.61257415737958,
+          "std_theoretical": 6.49762261345514
+        },
+        "Exponential": {
+          "params": [
+            0.0,
+            8.509749420111884
+          ],
+          "loglik": -23021.946389094875,
+          "aic": 46045.89277818975,
+          "ks_stat": 0.18645386381448426,
+          "ks_pvalue": 1.5873305677063694e-223,
+          "mean_theoretical": 8.509749420111884,
+          "std_theoretical": 8.509749420111884
+        }
+      }
+    },
+    "v2_duration_ebike": {
+      "n": 10013,
+      "empirical_mean": 7.499054785445587,
+      "empirical_median": 5.937799999999999,
+      "empirical_std": 6.417487885106698,
+      "gamma_floc0": {
+        "shape": 2.6842942077920067,
+        "scale": 2.7936784141161675
+      },
+      "lognorm_floc0": {
+        "mu": 1.8170940956382355,
+        "sigma": 0.5876714984330048
+      },
+      "candidates": {
+        "Lognormal": {
+          "params": [
+            0.5876714984330048,
+            0.0,
+            6.153949652721977
+          ],
+          "loglik": -27079.612446125517,
+          "aic": 54163.22489225103,
+          "ks_stat": 0.04660869929768929,
+          "ks_pvalue": 2.4283508235332985e-19,
+          "mean_theoretical": 7.313873256399361,
+          "std_theoretical": 4.697392855267276
+        },
+        "Gamma": {
+          "params": [
+            2.6842942077920067,
+            0.0,
+            2.7936784141161675
+          ],
+          "loglik": -28075.141354170584,
+          "aic": 56154.28270834117,
+          "ks_stat": 0.09720912746035126,
+          "ks_pvalue": 8.244556320298924e-83,
+          "mean_theoretical": 7.499054785445587,
+          "std_theoretical": 4.5771112593396595
+        },
+        "Weibull": {
+          "params": [
+            1.4388965491316632,
+            0.0,
+            8.36730885022314
+          ],
+          "loglik": -28990.652806982187,
+          "aic": 57985.305613964374,
+          "ks_stat": 0.11483073917635199,
+          "ks_pvalue": 1.7778156080635171e-115,
+          "mean_theoretical": 7.59497690156696,
+          "std_theoretical": 5.358787825949837
+        },
+        "Exponential": {
+          "params": [
+            0.0,
+            7.499054785445587
+          ],
+          "loglik": -30186.96194071928,
+          "aic": 60375.92388143856,
+          "ks_stat": 0.23969275926811084,
+          "ks_pvalue": 0.0,
+          "mean_theoretical": 7.499054785445587,
+          "std_theoretical": 7.499054785445587
+        }
+      }
+    }
+  },
+  "nhpp_train_summary": {
+    "n_train_days": 11,
+    "train_daily_mean": 781.0,
+    "train_daily_std": 136.84516798192035,
+    "train_cv_daily": 0.17521788473997485,
+    "dur_lognorm_mu": 1.999356844418568,
+    "dur_lognorm_sigma": 0.7013515569429486
+  },
+  "oos_validation": {
+    "n_test_weekdays": 11,
+    "test_dates": [
+      "2026-09-16",
+      "2026-09-17",
+      "2026-09-18",
+      "2026-09-21",
+      "2026-09-22",
+      "2026-09-23",
+      "2026-09-24",
+      "2026-09-25",
+      "2026-09-28",
+      "2026-09-29",
+      "2026-09-30"
+    ],
+    "obs_daily_out": [
+      846,
+      988,
+      906,
+      660,
+      755,
+      843,
+      854,
+      812,
+      498,
+      788,
+      835
+    ],
+    "obs_fail_rates": [
+      16.705882352941178,
+      18.36099585062241,
+      8.736263736263735,
+      14.058956916099774,
+      16.378162450066576,
+      16.93404634581105,
+      17.27218582489577,
+      8.910295003010235,
+      9.908998988877654,
+      14.40677966101695,
+      17.27810650887574
+    ],
+    "obs_fail_mean": 14.450061239861917,
+    "obs_fail_std": 3.6103558834248726,
+    "sim_fail_mean": 15.412435221934686,
+    "sim_fail_std": 2.461254897925512,
+    "ks_2samp_stat": 0.25772727272727275,
+    "ks_2samp_pvalue": 0.41929026878860776,
+    "mannwhitney_stat": 1047.0,
+    "mannwhitney_pvalue": 0.7900082833544466,
+    "welch_t_stat": -0.872990421020716,
+    "welch_pvalue": 0.4021600231726066,
+    "metrics_outflow": {
+      "rmse": 4.733594759166468,
+      "mae": 3.521988636363636,
+      "mape_pct": 29.369713692437088,
+      "r2": 0.979978561665296,
+      "theil_u": 0.051852617804255194,
+      "theil_um_bias": 0.06634137799954117,
+      "theil_us_variance": 0.44667980610385005,
+      "theil_uc_covariance": 0.4869788158966182
+    },
+    "metrics_inflow": {
+      "rmse": 5.538118841696343,
+      "mae": 2.912291666666665,
+      "mape_pct": 30.333828164741455,
+      "r2": 0.9638364667013894,
+      "theil_u": 0.06438847116590023,
+      "theil_um_bias": 0.06838061441594141,
+      "theil_us_variance": 0.3540492970313145,
+      "theil_uc_covariance": 0.5775700885527546
+    },
+    "metrics_netflow": {
+      "rmse": 5.088967485200409,
+      "mae": 3.0320075757575755,
+      "mape_pct": 49.87098658956044,
+      "r2": 0.966726401300565,
+      "theil_u": 0.09621413722551318,
+      "theil_um_bias": 0.0020245355375986666,
+      "theil_us_variance": 0.327296422002283,
+      "theil_uc_covariance": 0.6706790424601123
+    }
+  },
+  "longitudinal_30days": {
+    "weekday_mean_base_ov": 13.849369551099148,
+    "weekend_mean_base_ov": 2.033719171930376,
+    "all_mean_base_u50": 12.656869299086933,
+    "all_mean_base_ov": 10.698529449987477,
+    "all_mean_react_1trk": 8.168725692755139,
+    "all_mean_hybrid_1trk": 7.731045294055414,
+    "all_mean_hybrid_angels": 6.494792468873769,
+    "records": [
+      {
+        "date": "2026-09-01",
+        "dow": "Tue",
+        "is_weekend": false,
+        "total_req": 1077,
+        "base_u50_fail": 22.376973073351902,
+        "base_ov_fail": 18.012999071494892,
+        "react_1trk_fail": 14.365152919369786,
+        "hybrid_1trk_fail": 13.71640407784986,
+        "hybrid_angels_fail": 9.537037037037036,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-02",
+        "dow": "Wed",
+        "is_weekend": false,
+        "total_req": 1425,
+        "base_u50_fail": 19.382022471910112,
+        "base_ov_fail": 16.07017543859649,
+        "react_1trk_fail": 13.674614305750351,
+        "hybrid_1trk_fail": 11.781206171107995,
+        "hybrid_angels_fail": 10.168302945301543,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-03",
+        "dow": "Thu",
+        "is_weekend": false,
+        "total_req": 1652,
+        "base_u50_fail": 16.38349514563107,
+        "base_ov_fail": 12.469733656174334,
+        "react_1trk_fail": 10.108958837772397,
+        "hybrid_1trk_fail": 8.217522658610273,
+        "hybrid_angels_fail": 7.617896009673519,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-04",
+        "dow": "Fri",
+        "is_weekend": false,
+        "total_req": 1426,
+        "base_u50_fail": 5.614035087719298,
+        "base_ov_fail": 3.506311360448808,
+        "react_1trk_fail": 1.5427769985974753,
+        "hybrid_1trk_fail": 2.1052631578947367,
+        "hybrid_angels_fail": 1.5427769985974753,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-05",
+        "dow": "Sat",
+        "is_weekend": true,
+        "total_req": 1158,
+        "base_u50_fail": 3.116883116883117,
+        "base_ov_fail": 1.2953367875647668,
+        "react_1trk_fail": 0.6044905008635579,
+        "hybrid_1trk_fail": 1.1255411255411256,
+        "hybrid_angels_fail": 1.1255411255411256,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-06",
+        "dow": "Sun",
+        "is_weekend": true,
+        "total_req": 1006,
+        "base_u50_fail": 0.8928571428571428,
+        "base_ov_fail": 2.1868787276341948,
+        "react_1trk_fail": 1.0923535253227408,
+        "hybrid_1trk_fail": 1.4910536779324055,
+        "hybrid_angels_fail": 0.8946322067594433,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-07",
+        "dow": "Mon",
+        "is_weekend": false,
+        "total_req": 1214,
+        "base_u50_fail": 0.0,
+        "base_ov_fail": 2.7182866556836904,
+        "react_1trk_fail": 1.070840197693575,
+        "hybrid_1trk_fail": 0.9884678747940692,
+        "hybrid_angels_fail": 0.9876543209876543,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-08",
+        "dow": "Tue",
+        "is_weekend": false,
+        "total_req": 1513,
+        "base_u50_fail": 19.70899470899471,
+        "base_ov_fail": 18.836748182419036,
+        "react_1trk_fail": 13.438735177865613,
+        "hybrid_1trk_fail": 12.928759894459102,
+        "hybrid_angels_fail": 9.120734908136482,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-09",
+        "dow": "Wed",
+        "is_weekend": false,
+        "total_req": 1716,
+        "base_u50_fail": 20.514319111630623,
+        "base_ov_fail": 17.074592074592072,
+        "react_1trk_fail": 13.213038416763679,
+        "hybrid_1trk_fail": 12.8130460104834,
+        "hybrid_angels_fail": 11.38211382113821,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-10",
+        "dow": "Thu",
+        "is_weekend": false,
+        "total_req": 1848,
+        "base_u50_fail": 20.10840108401084,
+        "base_ov_fail": 16.3961038961039,
+        "react_1trk_fail": 13.675675675675675,
+        "hybrid_1trk_fail": 12.324324324324325,
+        "hybrid_angels_fail": 10.167658193618172,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-11",
+        "dow": "Fri",
+        "is_weekend": false,
+        "total_req": 2053,
+        "base_u50_fail": 10.503175378602833,
+        "base_ov_fail": 7.501217730150998,
+        "react_1trk_fail": 4.375303840544483,
+        "hybrid_1trk_fail": 4.036964980544747,
+        "hybrid_angels_fail": 3.3560311284046693,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-12",
+        "dow": "Sat",
+        "is_weekend": true,
+        "total_req": 1964,
+        "base_u50_fail": 0.9669211195928753,
+        "base_ov_fail": 1.985743380855397,
+        "react_1trk_fail": 1.120162932790224,
+        "hybrid_1trk_fail": 1.5784114052953158,
+        "hybrid_angels_fail": 1.6326530612244898,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-13",
+        "dow": "Sun",
+        "is_weekend": true,
+        "total_req": 1143,
+        "base_u50_fail": 0.5244755244755245,
+        "base_ov_fail": 1.837270341207349,
+        "react_1trk_fail": 0.9615384615384616,
+        "hybrid_1trk_fail": 0.7874015748031495,
+        "hybrid_angels_fail": 0.699912510936133,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-14",
+        "dow": "Mon",
+        "is_weekend": false,
+        "total_req": 1560,
+        "base_u50_fail": 16.901408450704224,
+        "base_ov_fail": 15.256410256410257,
+        "react_1trk_fail": 11.246006389776358,
+        "hybrid_1trk_fail": 9.897828863346104,
+        "hybrid_angels_fail": 8.301404853128991,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-15",
+        "dow": "Tue",
+        "is_weekend": false,
+        "total_req": 1699,
+        "base_u50_fail": 21.926713947990546,
+        "base_ov_fail": 17.89287816362566,
+        "react_1trk_fail": 14.361078546307152,
+        "hybrid_1trk_fail": 13.396004700352526,
+        "hybrid_angels_fail": 12.434017595307918,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-16",
+        "dow": "Wed",
+        "is_weekend": false,
+        "total_req": 1700,
+        "base_u50_fail": 20.671378091872793,
+        "base_ov_fail": 16.705882352941178,
+        "react_1trk_fail": 14.302530900529723,
+        "hybrid_1trk_fail": 13.815402704291593,
+        "hybrid_angels_fail": 11.750881316098708,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-17",
+        "dow": "Thu",
+        "is_weekend": false,
+        "total_req": 1928,
+        "base_u50_fail": 21.339563862928348,
+        "base_ov_fail": 18.36099585062241,
+        "react_1trk_fail": 15.675116399379203,
+        "hybrid_1trk_fail": 13.643410852713178,
+        "hybrid_angels_fail": 12.933264355923434,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-18",
+        "dow": "Fri",
+        "is_weekend": false,
+        "total_req": 1820,
+        "base_u50_fail": 12.149532710280374,
+        "base_ov_fail": 8.736263736263735,
+        "react_1trk_fail": 5.856595511767926,
+        "hybrid_1trk_fail": 6.034009873834338,
+        "hybrid_angels_fail": 5.592105263157895,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-19",
+        "dow": "Sat",
+        "is_weekend": true,
+        "total_req": 1521,
+        "base_u50_fail": 1.247537754432042,
+        "base_ov_fail": 2.235371466140697,
+        "react_1trk_fail": 1.2483574244415243,
+        "hybrid_1trk_fail": 2.431011826544021,
+        "hybrid_angels_fail": 1.64257555847569,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-20",
+        "dow": "Sun",
+        "is_weekend": true,
+        "total_req": 660,
+        "base_u50_fail": 0.45385779122541603,
+        "base_ov_fail": 3.4848484848484853,
+        "react_1trk_fail": 2.878787878787879,
+        "hybrid_1trk_fail": 2.878787878787879,
+        "hybrid_angels_fail": 2.5757575757575757,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-21",
+        "dow": "Mon",
+        "is_weekend": false,
+        "total_req": 1323,
+        "base_u50_fail": 17.700453857791228,
+        "base_ov_fail": 14.058956916099774,
+        "react_1trk_fail": 11.547169811320755,
+        "hybrid_1trk_fail": 11.404833836858005,
+        "hybrid_angels_fail": 8.446455505279035,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-22",
+        "dow": "Tue",
+        "is_weekend": false,
+        "total_req": 1502,
+        "base_u50_fail": 20.0133422281521,
+        "base_ov_fail": 16.378162450066576,
+        "react_1trk_fail": 13.364361702127658,
+        "hybrid_1trk_fail": 11.870026525198938,
+        "hybrid_angels_fail": 10.484406104844062,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-23",
+        "dow": "Wed",
+        "is_weekend": false,
+        "total_req": 1683,
+        "base_u50_fail": 20.52349791790601,
+        "base_ov_fail": 16.93404634581105,
+        "react_1trk_fail": 13.107947805456702,
+        "hybrid_1trk_fail": 11.387900355871885,
+        "hybrid_angels_fail": 10.84123222748815,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-24",
+        "dow": "Thu",
+        "is_weekend": false,
+        "total_req": 1679,
+        "base_u50_fail": 20.465393794749403,
+        "base_ov_fail": 17.27218582489577,
+        "react_1trk_fail": 13.3492252681764,
+        "hybrid_1trk_fail": 14.498806682577566,
+        "hybrid_angels_fail": 10.852713178294573,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-25",
+        "dow": "Fri",
+        "is_weekend": false,
+        "total_req": 1661,
+        "base_u50_fail": 12.967430639324487,
+        "base_ov_fail": 8.910295003010235,
+        "react_1trk_fail": 5.59903672486454,
+        "hybrid_1trk_fail": 4.698795180722891,
+        "hybrid_angels_fail": 4.274533413606261,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-26",
+        "dow": "Sat",
+        "is_weekend": true,
+        "total_req": 609,
+        "base_u50_fail": 1.477832512315271,
+        "base_ov_fail": 2.4630541871921183,
+        "react_1trk_fail": 1.8062397372742198,
+        "hybrid_1trk_fail": 1.9704433497536946,
+        "hybrid_angels_fail": 1.6420361247947455,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-27",
+        "dow": "Sun",
+        "is_weekend": true,
+        "total_req": 256,
+        "base_u50_fail": 0.0,
+        "base_ov_fail": 0.78125,
+        "react_1trk_fail": 0.0,
+        "hybrid_1trk_fail": 0.0,
+        "hybrid_angels_fail": 0.0,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-28",
+        "dow": "Mon",
+        "is_weekend": false,
+        "total_req": 989,
+        "base_u50_fail": 11.854103343465045,
+        "base_ov_fail": 9.908998988877654,
+        "react_1trk_fail": 4.444444444444445,
+        "hybrid_1trk_fail": 4.651162790697675,
+        "hybrid_angels_fail": 3.535353535353535,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-29",
+        "dow": "Tue",
+        "is_weekend": false,
+        "total_req": 1652,
+        "base_u50_fail": 18.59052247873633,
+        "base_ov_fail": 14.40677966101695,
+        "react_1trk_fail": 10.93655589123867,
+        "hybrid_1trk_fail": 11.231884057971014,
+        "hybrid_angels_fail": 9.365558912386707,
+        "conservation_err_max": 0
+      },
+      {
+        "date": "2026-09-30",
+        "dow": "Wed",
+        "is_weekend": false,
+        "total_req": 1690,
+        "base_u50_fail": 21.330956625074272,
+        "base_ov_fail": 17.27810650887574,
+        "react_1trk_fail": 16.09467455621302,
+        "hybrid_1trk_fail": 14.22668240850059,
+        "hybrid_angels_fail": 11.93853427895981,
+        "conservation_err_max": 0
+      }
+    ]
+  },
+  "cross_year_2024_09_19": {
+    "base_overnight_fail": 12.961762799740765,
+    "base_total_req": 1543,
+    "hybrid_1trk_fail": 5.684754521963824
+  },
+  "ode_convergence": [
+    {
+      "dt_min": 15.0,
+      "euler_rmse": 0.4901887850845198,
+      "rk4_rmse": 0.04033906020538853,
+      "euler_linf": 3.604773541489042,
+      "rk4_linf": 0.40393638674226423
+    },
+    {
+      "dt_min": 5.0,
+      "euler_rmse": 0.16107092294203584,
+      "rk4_rmse": 0.0014249452355127195,
+      "euler_linf": 1.2141953202527347,
+      "rk4_linf": 0.04369394328001164
+    },
+    {
+      "dt_min": 1.0,
+      "euler_rmse": 0.03191285851653687,
+      "rk4_rmse": 4.513070087567267e-06,
+      "euler_linf": 0.24300346708918852,
+      "rk4_linf": 0.00019721750637052837
+    },
+    {
+      "dt_min": 0.25,
+      "euler_rmse": 0.007965047601988835,
+      "rk4_rmse": 0.0,
+      "euler_linf": 0.06064478184175215,
+      "rk4_linf": 0.0
+    }
+  ],
+  "ode_vs_des_metrics": {
+    "Hoboken Term": {
+      "rmse": 3.1156573887420667,
+      "mae": 2.4458164721913414,
+      "mape_pct": 22.909073272108156,
+      "r2": 0.9135879619480937,
+      "theil_u": 0.08232790463093068,
+      "theil_um_bias": 0.006472076362729196,
+      "theil_us_variance": 0.5865675935805894,
+      "theil_uc_covariance": 0.4069603300566847
+    },
+    "Grove St": {
+      "rmse": 1.3045559758699672,
+      "mae": 0.9071303973837406,
+      "mape_pct": 18.567228403267517,
+      "r2": 0.9940827990875194,
+      "theil_u": 0.026028706811112426,
+      "theil_um_bias": 0.09112236183275454,
+      "theil_us_variance": 0.39373339707617266,
+      "theil_uc_covariance": 0.5151442410911141
+    },
+    "River & 1st": {
+      "rmse": 0.6919967983321152,
+      "mae": 0.49223435587872993,
+      "mape_pct": 15.349467353720014,
+      "r2": 0.9945994731739523,
+      "theil_u": 0.02330037051093153,
+      "theil_um_bias": 0.0816729009045738,
+      "theil_us_variance": 0.3755178986127169,
+      "theil_uc_covariance": 0.5428092004826091
+    },
+    "Hamilton Pk": {
+      "rmse": 1.8517901980163656,
+      "mae": 1.0857055580303683,
+      "mape_pct": 7.017555791058186,
+      "r2": 0.8766819930081668,
+      "theil_u": 0.0551749303643109,
+      "theil_um_bias": 0.14008545931648456,
+      "theil_us_variance": 0.10638463540036391,
+      "theil_uc_covariance": 0.7535299052831498
+    }
+  },
+  "extreme_tests": [
+    {
+      "code": "E1_Zero_Demand",
+      "desc": "Permintaan 0 (sistem diam total)",
+      "total_req": 0,
+      "fail_rate": 0.0,
+      "bikes_reb": 0,
+      "expected": "0 gagal, 0 km truk, stok tetap",
+      "passed": true
+    },
+    {
+      "code": "E2_Empty_Network_Start",
+      "desc": "Stok awal 0 di semua stasiun (tanpa truk)",
+      "total_req": 1685,
+      "fail_rate": 18.219584569732937,
+      "bikes_reb": 0,
+      "expected": "Lonjakan stockout tajam, 0 pelanggaran batas stok >= 0",
+      "passed": true
+    },
+    {
+      "code": "E3_Full_Network_Start",
+      "desc": "Stok awal penuh 100% kapasitas (tanpa truk)",
+      "total_req": 1700,
+      "fail_rate": 25.11764705882353,
+      "bikes_reb": 0,
+      "expected": "Lonjakan dock-full tajam, 0 pelanggaran batas S <= C",
+      "passed": true
+    },
+    {
+      "code": "E4_Demand_Surge_3x_5x",
+      "desc": "Lonjakan permintaan 3x & 5x (30 rep NHPP)",
+      "total_req": 7898,
+      "fail_rate": 25.106614181912857,
+      "bikes_reb": 0,
+      "expected": "Saturasi nonlinier: 1x=10.25% -> 3x=21.89% -> 5x=25.11%",
+      "passed": true
+    },
+    {
+      "code": "E5_OneWay_Tidal_Shock",
+      "desc": "180 trip searah pagi Residensial -> Grove St PATH",
+      "total_req": 224,
+      "fail_rate": 63.83928571428571,
+      "bikes_reb": 304,
+      "expected": "Base=63.84% vs 2-Truk=22.19% (konservasi=0)",
+      "passed": true
+    },
+    {
+      "code": "E6_Outage_And_TruckFail",
+      "desc": "Pemotongan kapasitas Grove St 50% & truk mogok 08:00",
+      "total_req": 1697,
+      "fail_rate": 16.470588235294116,
+      "bikes_reb": 30,
+      "expected": "Outage=16.26%, Mogok08=16.47% (>= Hybrid 13.82%)",
+      "passed": true
+    },
+    {
+      "code": "E7_Capacity_Bounds_2_1000",
+      "desc": "Kapasitas ekstrem C=2 vs C=1000 di semua stasiun",
+      "total_req": 1707,
+      "fail_rate": 45.23522316043426,
+      "bikes_reb": 0,
+      "expected": "C=2 gagal=45.24% (>2x Base), C=1000 gagal=0.00% (=0%)",
+      "passed": true
+    }
+  ],
+  "surge_rates": {
+    "1.0": {
+      "base": 16.301795766544277,
+      "1trk": 10.252095495335675,
+      "2trk": 8.754341271416909
+    },
+    "3.0": {
+      "base": 26.853126522330196,
+      "1trk": 21.89007764219134,
+      "2trk": 20.90669083958621
+    },
+    "5.0": {
+      "base": 29.44398948149425,
+      "1trk": 25.106614181912857,
+      "2trk": 24.136133040216528
+    }
+  },
+  "mc_realistic_summary": {
+    "1_Baseline_Uniform50": {
+      "mean_fail_pct": 19.25642303971657,
+      "std_fail_pct": 2.6282349599448853,
+      "ci95_low": 13.427430735915335,
+      "ci95_high": 23.607068071209014,
+      "p95_worst": 22.982123202111666,
+      "mean_bikes_reb": 0.0,
+      "mean_truck_km": 0.0,
+      "mean_angels_div": 0.0,
+      "max_cons_err": 0,
+      "max_bound_viol": 0
+    },
+    "2_Baseline_Overnight": {
+      "mean_fail_pct": 16.341404096890823,
+      "std_fail_pct": 2.542830536468704,
+      "ci95_low": 10.963816337123328,
+      "ci95_high": 20.701001612458054,
+      "p95_worst": 20.292683624983304,
+      "mean_bikes_reb": 0.0,
+      "mean_truck_km": 0.0,
+      "mean_angels_div": 0.0,
+      "max_cons_err": 0,
+      "max_bound_viol": 0
+    },
+    "3_Reactive_1Truck": {
+      "mean_fail_pct": 10.70536028139215,
+      "std_fail_pct": 2.8969883413304496,
+      "ci95_low": 4.902630805408584,
+      "ci95_high": 16.322428086768152,
+      "p95_worst": 15.167644836118525,
+      "mean_bikes_reb": 191.742,
+      "mean_truck_km": 92.94532007606624,
+      "mean_angels_div": 0.0,
+      "max_cons_err": 0,
+      "max_bound_viol": 0
+    },
+    "4_Reactive_2Trucks": {
+      "mean_fail_pct": 8.837150982587417,
+      "std_fail_pct": 2.9342793723167278,
+      "ci95_low": 3.2086999380964816,
+      "ci95_high": 14.610284190918874,
+      "p95_worst": 13.379062645856811,
+      "mean_bikes_reb": 242.436,
+      "mean_truck_km": 117.62769089911588,
+      "mean_angels_div": 0.0,
+      "max_cons_err": 0,
+      "max_bound_viol": 0
+    },
+    "5_Hybrid_1Truck": {
+      "mean_fail_pct": 10.106504126051128,
+      "std_fail_pct": 2.6945652714903097,
+      "ci95_low": 4.762845849802371,
+      "ci95_high": 15.138945884173527,
+      "p95_worst": 14.409194607947743,
+      "mean_bikes_reb": 245.1,
+      "mean_truck_km": 119.65921233924124,
+      "mean_angels_div": 0.0,
+      "max_cons_err": 0,
+      "max_bound_viol": 0
+    },
+    "6_Hybrid_1Trk_Angels20": {
+      "mean_fail_pct": 8.703952521231592,
+      "std_fail_pct": 2.6489738034190546,
+      "ci95_low": 3.851757683708626,
+      "ci95_high": 13.804667731555138,
+      "p95_worst": 12.978901382709235,
+      "mean_bikes_reb": 237.634,
+      "mean_truck_km": 114.99149704762172,
+      "mean_angels_div": 27.072,
+      "max_cons_err": 0,
+      "max_bound_viol": 0
+    },
+    "7_DockExpand_1Truck": {
+      "mean_fail_pct": 6.926999316968597,
+      "std_fail_pct": 2.5945079136369356,
+      "ci95_low": 1.939477848101266,
+      "ci95_high": 12.296836275739679,
+      "p95_worst": 10.756880250092625,
+      "mean_bikes_reb": 266.304,
+      "mean_truck_km": 120.14859128053484,
+      "mean_angels_div": 0.0,
+      "max_cons_err": 0,
+      "max_bound_viol": 0
+    }
+  },
+  "sensitivity": {
+    "dwell": [
+      {
+        "dwell_min": 0.0,
+        "mean_fail": 9.978175166134276,
+        "std_fail": 2.4626547414694673
+      },
+      {
+        "dwell_min": 2.0,
+        "mean_fail": 10.08381694192369,
+        "std_fail": 2.4256283378549606
+      },
+      {
+        "dwell_min": 4.0,
+        "mean_fail": 10.129843948503018,
+        "std_fail": 2.5287064430499155
+      },
+      {
+        "dwell_min": 8.0,
+        "mean_fail": 10.364930098038233,
+        "std_fail": 2.1921812470792443
+      },
+      {
+        "dwell_min": 15.0,
+        "mean_fail": 11.036478323270675,
+        "std_fail": 2.2710837256624994
+      }
+    ],
+    "trucks": [
+      {
+        "n_trucks": 0,
+        "mean_fail": 16.30681581358066,
+        "std_fail": 2.2655123175746383
+      },
+      {
+        "n_trucks": 1,
+        "mean_fail": 10.129843948503018,
+        "std_fail": 2.5287064430499155
+      },
+      {
+        "n_trucks": 2,
+        "mean_fail": 8.745545253045464,
+        "std_fail": 2.4694269028962124
+      },
+      {
+        "n_trucks": 3,
+        "mean_fail": 7.511542488275762,
+        "std_fail": 2.5127035215917783
+      }
+    ],
+    "angels": [
+      {
+        "angel_prob": 0.0,
+        "mean_fail": 10.129843948503018,
+        "std_fail": 2.5287064430499155
+      },
+      {
+        "angel_prob": 0.1,
+        "mean_fail": 9.303722040259027,
+        "std_fail": 2.346005202694333
+      },
+      {
+        "angel_prob": 0.2,
+        "mean_fail": 8.57456657417934,
+        "std_fail": 2.4536079762595393
+      },
+      {
+        "angel_prob": 0.3,
+        "mean_fail": 7.93758911367205,
+        "std_fail": 2.6056980664542166
+      }
+    ],
+    "threshold": [
+      {
+        "threshold": 0.1,
+        "mean_fail": 10.129843948503018,
+        "std_fail": 2.5287064430499155
+      },
+      {
+        "threshold": 0.15,
+        "mean_fail": 10.129843948503018,
+        "std_fail": 2.5287064430499155
+      },
+      {
+        "threshold": 0.2,
+        "mean_fail": 10.129843948503018,
+        "std_fail": 2.5287064430499155
+      },
+      {
+        "threshold": 0.25,
+        "mean_fail": 10.129843948503018,
+        "std_fail": 2.5287064430499155
+      },
+      {
+        "threshold": 0.3,
+        "mean_fail": 10.129843948503018,
+        "std_fail": 2.5287064430499155
+      }
+    ]
+  },
+  "doe_2_4_effects": {
+    "A": {
+      "coef_effect_2x": -1.807048926090141,
+      "F": 25.034285491552065,
+      "p_value": 1.5669089426231232e-06
+    },
+    "B": {
+      "coef_effect_2x": -1.0010413695423501,
+      "F": 7.682444464466876,
+      "p_value": 0.006287662995247134
+    },
+    "C": {
+      "coef_effect_2x": -0.9876167651680767,
+      "F": 7.477773137680947,
+      "p_value": 0.007004401157604159
+    },
+    "D": {
+      "coef_effect_2x": -3.517234797182067,
+      "F": 94.841431467901,
+      "p_value": 1.1971071912801027e-17
+    },
+    "A:B": {
+      "coef_effect_2x": 0.5462809912785502,
+      "F": 2.287850045058463,
+      "p_value": 0.1325085718359589
+    },
+    "A:C": {
+      "coef_effect_2x": -0.3847278034504749,
+      "F": 1.1347560946347,
+      "p_value": 0.28848628595311376
+    },
+    "A:D": {
+      "coef_effect_2x": 0.13328680119100478,
+      "F": 0.13619766704990766,
+      "p_value": 0.7126145939586783
+    },
+    "B:C": {
+      "coef_effect_2x": 0.6823652182881308,
+      "F": 3.5696788122972536,
+      "p_value": 0.06078648588903333
+    },
+    "B:D": {
+      "coef_effect_2x": 0.6490967619411031,
+      "F": 3.2300873227975533,
+      "p_value": 0.07432211648339342
+    },
+    "C:D": {
+      "coef_effect_2x": -0.09095207665735328,
+      "F": 0.06341917922370537,
+      "p_value": 0.8015182116955495
+    }
+  },
+  "vv_scorecard": [
+    {
+      "id": "VER-01",
+      "name": "Kualitas RNG CLCG L'Ecuyer (KS, Chi2, Lag-1, Runs)",
+      "passed": true,
+      "metric": "KS p=0.9356, r1=-0.00405"
+    },
+    {
+      "id": "VER-02",
+      "name": "Konservasi Massa Eksak pada 3.500+ Run Monte Carlo",
+      "passed": true,
+      "metric": "Max Conservation Error = 0 sepeda"
+    },
+    {
+      "id": "VER-03",
+      "name": "Invarian Batas Fisik Stok & Muatan Truk (0<=S<=C, 0<=L<=Q)",
+      "passed": true,
+      "metric": "Total Pelanggaran Batas = 0"
+    },
+    {
+      "id": "VER-04",
+      "name": "Konvergensi Numerik ODE (RK4 < Euler pada dt=5 & dt=1 mnt)",
+      "passed": true,
+      "metric": "dt=5m RMSE: RK4=0.0014 vs Euler=0.1611"
+    },
+    {
+      "id": "VAL-01",
+      "name": "Reproduksi Profil Jam Sibuk Out-of-Sample (Theil U < 0.15, R2 > 0.85)",
+      "passed": true,
+      "metric": "Outflow R2=0.9800, Theil U=0.0519, U^M=0.066"
+    },
+    {
+      "id": "VAL-02",
+      "name": "Keselarasan Distribusi Holdout Empiris vs NHPP (KS & MW p > 0.05)",
+      "passed": true,
+      "metric": "Holdout KS p=0.4193, Mann-Whitney p=0.7900"
+    },
+    {
+      "id": "VAL-03",
+      "name": "Kesetaraan Struktur Makro ODE vs Rata-rata Ansambel DES (Grove St R2 > 0.80)",
+      "passed": true,
+      "metric": "Grove St ODE vs DES R2=0.9941, RMSE=1.30"
+    },
+    {
+      "id": "VAL-04",
+      "name": "Seluruh 7 Uji Kondisi Ekstrem (E1 s.d. E7) Lulus",
+      "passed": true,
+      "metric": "7/7 skenario ekstrem PASS"
+    },
+    {
+      "id": "VAL-05",
+      "name": "Validasi Longitudinal 30 Hari Penuh (0 Pelanggaran Konservasi)",
+      "passed": true,
+      "metric": "30 hari error max = 0"
+    }
+  ],
+  "data_quality_2025": {
+    "rows_202509": 116071,
+    "null_start_2025": 0,
+    "null_end_2025": 361,
+    "nonpos_dur_2025": 0,
+    "outlier_gt90m_2025": 539,
+    "ebike_share_2025_pct": 63.59211172472021,
+    "member_share_2025_pct": 75.62009459727236,
+    "cluster_out_2025": 18439,
+    "cluster_intra_2025": 2537,
+    "active_stations_count": 7,
+    "active_stations": [
+      "City Hall - Washington St & 1 St",
+      "Columbus Park - Clinton St & 9 St",
+      "Exchange Pl",
+      "Grove St PATH",
+      "Hamilton Park",
+      "Newport PATH",
+      "River St & 1 St"
+    ]
+  },
+  "cross_year_2025_09_17": {
+    "date": "2025-09-17",
+    "base_total_req": 1229,
+    "base_uniform50_fail": 15.604575163398692,
+    "base_overnight_fail": 11.472742066720912,
+    "reactive_1trk_fail": 7.892595606183889,
+    "hybrid_1trk_fail": 8.387622149837133,
+    "hybrid_angels20_fail": 7.160292921074044,
+    "dock_expand_1trk_fail": 6.102522375915378,
+    "max_cons_err": 0
+  },
+  "longitudinal_30days_2025": {
+    "all_mean_base_ov": 7.169444454223041,
+    "all_mean_hybrid_1trk": 4.007032240145437,
+    "all_mean_hybrid_angels": 3.1869538529705754,
+    "weekday_mean_base_ov": 8.845187157628898,
+    "weekend_mean_base_ov": 2.5611520198569386,
+    "max_cons_err": 0
+  }
+}

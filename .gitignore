@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+.wrangler/
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.pptx
+*.log

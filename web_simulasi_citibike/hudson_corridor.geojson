@@ -1,0 +1,180 @@
+{
+  "type": "FeatureCollection",
+  "name": "hudson_citibike_corridor",
+  "crs": {
+    "type": "name",
+    "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "corridor_boundary",
+        "name": "Hudson River Commuter Study Corridor (Jersey City - Hoboken)"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-74.0485, 40.7130],
+          [-74.0255, 40.7130],
+          [-74.0240, 40.7515],
+          [-74.0485, 40.7515],
+          [-74.0485, 40.7130]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "waterfront_line",
+        "name": "Hudson River Waterfront Edge"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-74.0322, 40.7135],
+          [-74.0315, 40.7185],
+          [-74.0308, 40.7275],
+          [-74.0272, 40.7365],
+          [-74.0252, 40.7488]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "path_rail",
+        "name": "PATH Rail Transit Spine (Grove St - Exchange Pl - Newport - Hoboken)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-74.043117, 40.719586],
+          [-74.033459, 40.716247],
+          [-74.033759, 40.727224],
+          [-74.030305, 40.735938]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "station",
+        "id": 0,
+        "short": "Exchange Pl",
+        "name": "Exchange Pl",
+        "role": "transit",
+        "capInit": 35,
+        "capGbfs": 30,
+        "capExp": 30,
+        "overnightRatio": 0.03
+      },
+      "geometry": { "type": "Point", "coordinates": [-74.033459, 40.716247] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "station",
+        "id": 1,
+        "short": "Grove St",
+        "name": "Grove St PATH",
+        "role": "transit",
+        "capInit": 50,
+        "capGbfs": 42,
+        "capExp": 54,
+        "overnightRatio": 0.05
+      },
+      "geometry": { "type": "Point", "coordinates": [-74.043117, 40.719586] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "station",
+        "id": 2,
+        "short": "River & 1st",
+        "name": "River St & 1 St",
+        "role": "transit",
+        "capInit": 35,
+        "capGbfs": 24,
+        "capExp": 36,
+        "overnightRatio": 0.04
+      },
+      "geometry": { "type": "Point", "coordinates": [-74.028865, 40.737215] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "station",
+        "id": 3,
+        "short": "Hoboken Term",
+        "name": "Hoboken Terminal - Hudson St & Hudson Pl",
+        "role": "transit",
+        "capInit": 45,
+        "capGbfs": 42,
+        "capExp": 42,
+        "overnightRatio": 0.02
+      },
+      "geometry": { "type": "Point", "coordinates": [-74.030305, 40.735938] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "station",
+        "id": 4,
+        "short": "Newport PATH",
+        "name": "Newport PATH",
+        "role": "transit",
+        "capInit": 35,
+        "capGbfs": 18,
+        "capExp": 30,
+        "overnightRatio": 0.17
+      },
+      "geometry": { "type": "Point", "coordinates": [-74.033759, 40.727224] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "station",
+        "id": 5,
+        "short": "Hamilton Pk",
+        "name": "Hamilton Park",
+        "role": "residential",
+        "capInit": 30,
+        "capGbfs": 26,
+        "capExp": 26,
+        "overnightRatio": 0.85
+      },
+      "geometry": { "type": "Point", "coordinates": [-74.044247, 40.727596] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "station",
+        "id": 6,
+        "short": "Columbus Pk",
+        "name": "Columbus Park - Clinton St & 9 St",
+        "role": "residential",
+        "capInit": 20,
+        "capGbfs": 26,
+        "capExp": 26,
+        "overnightRatio": 0.92
+      },
+      "geometry": { "type": "Point", "coordinates": [-74.032453, 40.748161] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "featureType": "station",
+        "id": 7,
+        "short": "City Hall",
+        "name": "City Hall - Washington St & 1 St",
+        "role": "residential",
+        "capInit": 30,
+        "capGbfs": 8,
+        "capExp": 20,
+        "overnightRatio": 0.75
+      },
+      "geometry": { "type": "Point", "coordinates": [-74.030970, 40.737360] }
+    }
+  ]
+}

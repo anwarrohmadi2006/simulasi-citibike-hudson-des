@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hudson Mobility Lab — Simulasi Kejadian Diskrit Citi Bike NYC (September 2026)</title>
+  <meta name="description" content="Simulator interaktif Discrete-Event Simulation (DES) terkopel untuk jaringan bike-sharing Citi Bike koridor Sungai Hudson berbasis 106.628 perjalanan empiris (September 2026) dan telemetri GBFS aktual." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" />
+  <link rel="stylesheet" href="styles.css?v=9" />
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script defer src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script type="module" src="app.js?v=9"></script>
+</head>
+<body>
+  <a class="skip-link" href="#simulator">Lewati ke Simulator Interaktif</a>
+
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">HM</span>
+        <span>Hudson Mobility Lab</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#simulator">Simulator DES</a>
+        <a href="#kapasitas">Kapasitas GBFS</a>
+        <a href="#data">Validasi Sept 2026</a>
+        <a href="#skenario">500 Replikasi</a>
+      </nav>
+      <a href="#simulator" class="btn btn-primary">
+        <iconify-icon icon="solar:play-bold" width="15" aria-hidden="true"></iconify-icon>
+        Jalankan Simulasi
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">
+            <iconify-icon icon="solar:bicycle-bold" width="16" aria-hidden="true"></iconify-icon>
+            Pemodelan Sistem · Kelompok 1 · UIN Raden Mas Said Surakarta
+          </span>
+          <h1 class="hero-title" data-reveal-words>
+            Simulasi jaringan <em>bike-sharing</em> koridor Sungai Hudson.
+          </h1>
+          <p class="hero-lead">
+            Simulator kejadian diskrit (DES) terkopel untuk delapan stasiun Citi Bike koridor Sungai Hudson. Dikalibrasi pada 106.628 perjalanan empiris satu bulan penuh (September 2026), kapasitas fisik GBFS aktual (216 dok), dan kinematika truk nyata.
+          </p>
+          <div class="hero-actions">
+            <a href="#simulator" class="btn btn-primary">
+              <iconify-icon icon="solar:sliders-minimalistic-horizontal-bold" width="16" aria-hidden="true"></iconify-icon>
+              Buka Lab Simulasi
+            </a>
+            <a href="#skenario" class="btn btn-ghost">
+              <iconify-icon icon="solar:chart-2-bold" width="16" aria-hidden="true"></iconify-icon>
+              Hasil 500 Replikasi
+            </a>
+          </div>
+
+          <dl class="proof-strip">
+            <div class="proof-item">
+              <dt>Data Empiris Sept 2026</dt>
+              <dd>106.628 trip</dd>
+            </div>
+            <div class="proof-item">
+              <dt>Kapasitas GBFS Riil</dt>
+              <dd>216 dok</dd>
+            </div>
+            <div class="proof-item">
+              <dt>Galat Konservasi</dt>
+              <dd>0 sepeda</dd>
+            </div>
+          </dl>
+        </div>
+
+        <aside class="hero-aside" aria-label="Ringkasan penurunan kegagalan 500 replikasi">
+          <div class="aside-head">
+            <span class="aside-label">Ringkasan 500 Replikasi NHPP</span>
+            <span class="status-pill">Validasi R² = 0,9800</span>
+          </div>
+          <div class="hero-mini-bars">
+            <div class="mini-row">
+              <span>Existing (0 Truk)</span>
+              <div class="mini-bar-track"><div class="mini-bar-fill" style="width: 82%; background: var(--vermilion);"></div></div>
+              <span class="mono">16,34%</span>
+            </div>
+            <div class="mini-row">
+              <span>1 Truk Reaktif</span>
+              <div class="mini-bar-track"><div class="mini-bar-fill" style="width: 54%; background: var(--ink);"></div></div>
+              <span class="mono">10,71%</span>
+            </div>
+            <div class="mini-row">
+              <span>Hibrid + Angels</span>
+              <div class="mini-bar-track"><div class="mini-bar-fill" style="width: 44%; background: var(--cobalt);"></div></div>
+              <span class="mono">8,70%</span>
+            </div>
+            <div class="mini-row">
+              <span>Ekspansi + Truk</span>
+              <div class="mini-bar-track"><div class="mini-bar-fill" style="width: 35%; background: var(--emerald);"></div></div>
+              <span class="mono">6,93%</span>
+            </div>
+          </div>
+          <p style="margin: 1rem 0 0; font-size: 0.79rem; color: var(--ink-muted);">
+            Sumber: Eksekusi Monte Carlo CLCG L'Ecuyer pada model DES terkopel (September 2026). Seluruh 2.000+ lintasan mencatat tepat 0 galat konservasi jumlah sepeda.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- LIVE INTERACTIVE DES SIMULATOR -->
+    <section id="simulator" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-num">01 / Simulator Interaktif</span>
+            <h2 class="section-title" data-reveal-words>Uji skenario DES secara langsung di peramban.</h2>
+          </div>
+          <p class="section-desc">
+            Pilih salah satu dari empat skenario inti atau ubah parameter armada truk, insentif Bike Angels, dan kapasitas dok bottleneck. Mesin menjalankan generator CLCG L'Ecuyer dan hukum konservasi massa eksak selama 24 jam penuh.
+          </p>
+        </div>
+
+        <div class="preset-bar" role="group" aria-label="Preset Skenario Simulasi">
+          <button type="button" class="preset-btn is-active" data-preset="existing">1. Kondisi Saat Ini (Existing)</button>
+          <button type="button" class="preset-btn" data-preset="reactive1">2. Usulan 1: 1 Truk Reaktif</button>
+          <button type="button" class="preset-btn" data-preset="hybridAngels">3. Usulan 2: 1 Truk Hibrid + Angels 20%</button>
+          <button type="button" class="preset-btn" data-preset="dockExpand">4. Usulan 3: Ekspansi Dok + 1 Truk Hibrid</button>
+        </div>
+
+        <div class="sim-capture-frame" id="simCaptureFrame">
+          <div class="sim-frame-bar">
+            <div class="sim-frame-title">
+              <strong>Purwarupa Simulator DES Terkopel</strong>
+              <span class="sim-frame-badge" id="activeScenarioBadge">1. Kondisi Saat Ini (Existing)</span>
+            </div>
+            <div class="sim-frame-meta mono">September 2026 · 8 Stasiun · 216 Dok GBFS · CLCG L'Ecuyer</div>
+          </div>
+          <div class="sim-layout">
+          <form class="sim-controls" id="simForm" aria-label="Kontrol Parameter Simulasi">
+            <div class="control-group">
+              <div class="control-top"><label for="inpTrucks">Jumlah Truk Fisik</label><span id="valTrucks">0 truk</span></div>
+              <input id="inpTrucks" type="range" min="0" max="2" step="1" value="0" />
+            </div>
+            <div class="control-group">
+              <div class="control-top"><label for="inpSpeed">Kecepatan Truk</label><span id="valSpeed">18 km/jam</span></div>
+              <input id="inpSpeed" type="range" min="12" max="26" step="1" value="18" />
+            </div>
+            <div class="control-group">
+              <div class="control-top"><label for="inpCap">Kapasitas Truk (Q)</label><span id="valCap">20 sepeda</span></div>
+              <input id="inpCap" type="range" min="10" max="30" step="2" value="20" />
+            </div>
+            <div class="control-group">
+              <div class="control-top"><label for="inpAngels">Adopsi Bike Angels</label><span id="valAngels">0%</span></div>
+              <input id="inpAngels" type="range" min="0" max="30" step="5" value="0" />
+            </div>
+            <div class="control-group">
+              <div class="control-top"><label for="inpSeed">Seed CLCG L'Ecuyer</label><span id="valSeed">247411</span></div>
+              <input id="inpSeed" type="range" min="100001" max="500001" step="1000" value="247411" />
+            </div>
+
+            <label class="toggle-row" for="chkHybrid">
+              <span>Kontrol Hibrid Fase Pagi/Sore</span>
+              <input id="chkHybrid" type="checkbox" />
+            </label>
+            <label class="toggle-row" for="chkExpand">
+              <span>Ekspansi Dok 4 Bottleneck (+48)</span>
+              <input id="chkExpand" type="checkbox" />
+            </label>
+
+            <div class="playback-row">
+              <button type="button" id="btnPlayPause" class="btn btn-primary">
+                <iconify-icon icon="solar:pause-bold" width="15" aria-hidden="true"></iconify-icon>
+                Jeda
+              </button>
+              <button type="button" id="btnReset" class="btn btn-ghost">
+                <iconify-icon icon="solar:restart-bold" width="15" aria-hidden="true"></iconify-icon>
+                Ulang 00:00
+              </button>
+            </div>
+          </form>
+
+          <div class="sim-stage">
+            <div class="kpi-strip" aria-live="polite">
+              <div class="kpi-cell">
+                <div class="kpi-label">Jam Simulasi</div>
+                <div class="kpi-val" id="kpiClock">00:00</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="kpi-label">Tingkat Gagal</div>
+                <div class="kpi-val alert" id="kpiFail">0,00%</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="kpi-label">Stockout / Full</div>
+                <div class="kpi-val" id="kpiSplit">0 / 0</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="kpi-label">Truk (Spd / Km)</div>
+                <div class="kpi-val" id="kpiTruck">0 / 0,0</div>
+              </div>
+              <div class="kpi-cell">
+                <div class="kpi-label">Galat Konservasi</div>
+                <div class="kpi-val ok" id="kpiCons">0</div>
+              </div>
+            </div>
+
+            <div class="stage-panels">
+              <div class="panel">
+                <h3 class="panel-title">
+                  <span>Peta Vektor 3D GeoJSON — Koridor Sungai Hudson</span>
+                  <span style="display:inline-flex;align-items:center;gap:0.5rem;">
+                    <span class="mono" style="font-size: 0.75rem; color: var(--ink-muted);" id="capBadge">216 dok GBFS</span>
+                    <button type="button" id="btnPitchToggle" class="geojson-link" style="cursor:pointer;">3D</button>
+                    <a href="hudson_corridor.geojson" download class="geojson-link">GeoJSON</a>
+                  </span>
+                </h3>
+                <div class="map-canvas-wrap">
+                  <div id="geoMap" role="region" aria-label="Peta Vektor 3D MapLibre GeoJSON 8 stasiun Citi Bike koridor Sungai Hudson"></div>
+                </div>
+                <div class="legend-row">
+                  <span><span class="legend-dot" style="background: var(--emerald);"></span>Seimbang (25–80%)</span>
+                  <span><span class="legend-dot" style="background: var(--vermilion);"></span>Kritis (&lt;15% atau &gt;90%)</span>
+                  <span><span class="legend-dot" style="background: var(--cobalt);"></span>Truk Fisik &amp; Jalur PATH</span>
+                </div>
+              </div>
+
+              <div class="panel">
+                <h3 class="panel-title">
+                  <span>Lintasan Kegagalan Kumulatif 24 Jam (%)</span>
+                  <span class="mono" style="font-size: 0.75rem; color: var(--ink-muted);">NHPP + CLCG</span>
+                </h3>
+                <div class="chart-wrap">
+                  <canvas id="liveChart" aria-label="Grafik tingkat kegagalan kumulatif sepanjang 24 jam"></canvas>
+                </div>
+              </div>
+            </div>
+
+            <div class="station-bars" id="stationGrid" aria-label="Status stok sepeda per stasiun"></div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KAPASITAS GBFS AKTUAL & ESTIMASI BIAYA -->
+    <section id="kapasitas" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-num">02 / Kapasitas GBFS &amp; Estimasi Biaya</span>
+            <h2 class="section-title" data-reveal-words>216 dok fisik GBFS dan efisiensi biaya kebijakan.</h2>
+          </div>
+          <p class="section-desc">
+            Seluruh parameter kapasitas fisik dan stok dini hari (04:11 EST) diambil langsung dari umpan GBFS resmi Citi Bike. Empat titik bottleneck (City Hall 8 dok, Newport PATH 18 dok, River St &amp; 1 St 24 dok, Grove St PATH 42 dok) menjadi target ekspansi +48 dok pada Usulan 3.
+          </p>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <table class="data-table" aria-label="Spesifikasi kapasitas fisik GBFS 8 stasiun dan target ekspansi">
+              <thead>
+                <tr>
+                  <th>Stasiun (GBFS Resmi)</th>
+                  <th>Peran</th>
+                  <th class="num">GBFS Riil</th>
+                  <th class="num">Usulan 3</th>
+                </tr>
+              </thead>
+              <tbody id="gbfsTableBody"></tbody>
+            </table>
+          </div>
+          <div>
+            <table class="data-table" aria-label="Estimasi biaya CAPEX dan OPEX benchmark NYC/NJ">
+              <thead>
+                <tr>
+                  <th>Skenario Operasional</th>
+                  <th class="num">CAPEX</th>
+                  <th class="num">OPEX / Thn</th>
+                  <th class="num">Gagal</th>
+                </tr>
+              </thead>
+              <tbody id="costTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALIDASI OUT-OF-SAMPLE SEPTEMBER 2026 -->
+    <section id="data" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-num">03 / Validasi Empiris September 2026</span>
+            <h2 class="section-title" data-reveal-words>Validasi out-of-sample 1–15 vs 16–30 September 2026.</h2>
+          </div>
+          <p class="section-desc">
+            Satu bulan penuh September 2026 (106.628 trip, seluruh 8 stasiun aktif utuh) dibelah menjadi set kalibrasi dan set uji terpisah. Bulan September mewakili beban puncak musim gugur (peak-season capacity design); angka kegagalan tidak digeneralisasikan langsung ke musim dingin.
+          </p>
+        </div>
+
+        <div class="year-grid">
+          <article class="year-block">
+            <span class="year-tag">SET KALIBRASI (TRAIN) · 1–15 SEPT 2026</span>
+            <div class="year-num">11 hari kerja</div>
+            <p>Digunakan untuk mengestimasi laju kedatangan NHPP 24 jam, overdispersi harian Gamma, dan parameter durasi Lognormal berbatas nol.</p>
+          </article>
+          <article class="year-block">
+            <span class="year-tag">SET VALIDASI (HOLDOUT) · 16–30 SEPT 2026</span>
+            <div class="year-num">R² = 0,9800</div>
+            <p>Uji di luar sampel mengonfirmasi kesesuaian aliran keluar per jam dan distribusi kegagalan harian (KS <strong>p = 0,4193</strong>; Mann-Whitney <strong>p = 0,7900</strong>).</p>
+          </article>
+          <article class="year-block">
+            <span class="year-tag">AUDIT INTEGRITAS · 8 STASIUN AKTIF</span>
+            <div class="year-num">106.628 trip</div>
+            <p>0 baris kosong stasiun asal, 0 durasi non-positif, pangsa e-bike <strong>54,02%</strong>, member <strong>78,43%</strong>, dan <strong>0 galat konservasi</strong> di seluruh replikasi.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 500 REPLICATIONS COMPARISON -->
+    <section id="skenario" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-num">04 / Evaluasi 500 Replikasi Monte Carlo</span>
+            <h2 class="section-title" data-reveal-words>Ekspansi dok selektif memangkas kegagalan 57,6%.</h2>
+          </div>
+          <p class="section-desc">
+            Uji kecukupan replikasi pada CI 95% dan batas galat ±0,50% membutuhkan minimal 103 replikasi; seluruh skenario dijalankan 500 replikasi sehingga estimasi sangat stabil.
+          </p>
+        </div>
+
+        <div class="two-col">
+          <div class="panel">
+            <h3 class="panel-title">
+              <span>Rata-rata Kegagalan &amp; Rentang CI 95% (500 Replikasi)</span>
+              <span class="mono" style="font-size: 0.75rem; color: var(--ink-muted);">% Permintaan Gagal</span>
+            </h3>
+            <div class="chart-wrap">
+              <canvas id="mc500Chart" aria-label="Grafik batang perbandingan 4 skenario pada 500 replikasi Monte Carlo"></canvas>
+            </div>
+          </div>
+
+          <div>
+            <table class="data-table" aria-label="Tabel ringkasan 500 replikasi Monte Carlo">
+              <thead>
+                <tr>
+                  <th>Skenario Operasional</th>
+                  <th class="num">Rerata</th>
+                  <th class="num">CI 95%</th>
+                  <th class="num">Selisih</th>
+                </tr>
+              </thead>
+              <tbody id="mcTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <strong>Kelompok 1 — Pemodelan Sistem (3111030032)</strong><br />
+        Anwar Rohmadi (247411027) · Muhammad Thoriq Yusron Muttaqiin (247411016) · Ahmad Ruhayani Azis (247411018)<br />
+        Program Studi Sains Data, UIN Raden Mas Said Surakarta
+      </div>
+      <div style="text-align: right;">
+        Sumber Data: Citi Bike AWS S3 Open Data (September 2026) &amp; GBFS Live Feed
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
